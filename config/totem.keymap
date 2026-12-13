@@ -64,6 +64,11 @@
             bindings = <&tog 6>;
             key-positions = <1 2 3>;
         };
+
+        poe2 {
+            bindings = <&tog 7>;
+            key-positions = <22 23 24>;
+        };
     };
 
     macros {
